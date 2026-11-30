@@ -1,0 +1,6 @@
+cluster,recency_days,frequency,monetary,average_order_value,average_freight,average_items_per_order,average_unique_products_per_order
+0,271.0,1.0,131.8,131.7,35.25,2.0,1.0
+1,274.0,1.0,45.8,45.9,14.78,1.0,1.0
+2,273.0,1.0,149.98,147.89,34.74,2.0,2.0
+3,266.0,1.0,149.9,149.9,19.89,1.0,1.0
+4,249.0,2.0,178.68,87.44,17.76,1.0,1.0
